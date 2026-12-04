@@ -1,22 +1,21 @@
 <div align="center">
 
-# Smart HR Bot
+# 🤖 Smart HR Telegram Bot
 
-**Davomat, vazifalar va jamoa hisoboti — Telegram ichida.**
+**Telegram orqali davomat, vazifalar va jamoa hisobotlarini boshqarish.**
 
-Kompaniyalar uchun aiogram, FastAPI, PostgreSQL va Celery asosidagi HR avtomatlashtirish MVP loyihasi.
-
-![Python](https://img.shields.io/badge/Python-3.11%2B-3776AB?logo=python&logoColor=white)
-![FastAPI](https://img.shields.io/badge/API-FastAPI-009688?logo=fastapi&logoColor=white)
-![aiogram](https://img.shields.io/badge/Bot-aiogram%203-2CA5E0?logo=telegram&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/Database-PostgreSQL-4169E1?logo=postgresql&logoColor=white)
-![Docker](https://img.shields.io/badge/Deploy-Docker%20Compose-2496ED?logo=docker&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?logo=fastapi&logoColor=white)
+![aiogram 3](https://img.shields.io/badge/aiogram%203-26A5E4?logo=telegram&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?logo=postgresql&logoColor=white)
 
 </div>
 
 ---
 
-## Nimalar bor?
+Kompaniyalar uchun aiogram, FastAPI, PostgreSQL va Celery asosidagi HR avtomatlashtirish MVP loyihasi.
+
+## ✨ Imkoniyatlar
 
 - **Davomat:** Telegram’dan joylashuv yuborib check-in/check-out qilish, ofis geofence’ini tekshirish va kechikish daqiqalarini hisoblash.
 - **Xodimlar:** taklif kodi yoki havolasi bilan ro‘yxatdan o‘tish, admin va xodim rollarini ajratish.
@@ -25,7 +24,7 @@ Kompaniyalar uchun aiogram, FastAPI, PostgreSQL va Celery asosidagi HR avtomatla
 - **Hisobotlar:** davomat va vazifalar bo‘yicha Excel hamda PDF eksporti.
 - **Avtomatik xabarlar:** har kuni 08:45 da check-in eslatmasi, 18:30 da adminlarga kunlik hisobot.
 
-## Arxitektura
+## 🏗 Arxitektura
 
 ```mermaid
 flowchart LR
@@ -40,7 +39,7 @@ flowchart LR
 
 Bot admin harakatlarini FastAPI’ga yuboradi. Celery/Redis eslatma, hisobot va xabarlarni fon rejimida bajaradi.
 
-## Tez ishga tushirish
+## 🚀 O‘rnatish
 
 ### 1. Muhit faylini sozlash
 
@@ -112,7 +111,7 @@ Ulangan admin botda `/start` yuborgach **👨‍💼 Admin Panel** tugmasini ko�
 
 Bot Telegram’dan bir martalik joriy joylashuvni oladi. Telegram botlari foydalanuvchidan Live Location ulashishni majburan so‘ray olmaydi.
 
-## API yo‘llari
+## 🔌 API
 
 Himoyalangan endpointlar `Authorization: Bearer <token>` talab qiladi. Tokenni `POST /api/auth/login` orqali oling.
 
@@ -143,6 +142,6 @@ API’ning to‘liq hujjatlari `/docs` sahifasida.
 - PostgreSQL va JWT uchun namunaviy qiymatlarni ishlab chiqarish muhitida ishlatmang.
 - Jadval sxemasi hozir SQLAlchemy `create_all` bilan yaratiladi; keyingi relizlarda Alembic migratsiyalarini qo‘shish tavsiya etiladi.
 
-## Texnologiyalar
+## 🧰 Texnologiyalar
 
 Python 3.11+ · aiogram 3 · FastAPI · SQLAlchemy 2 · PostgreSQL · Celery · Redis · Docker Compose
